@@ -1,0 +1,75 @@
+* {
+  /* 統一所有元素的預設間距，避免版面出現意外空白 */
+  padding: 0;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+body {
+   /* 設定整個頁面的背景、文字顏色與水平置中 */
+  display: flex;
+  background-color: rgb(255, 212, 105);
+  justify-content: center;
+  align-items: center;
+}
+
+.wrapper {
+  /* 待辦事項應用程式的主要容器 */
+  width: 450px;
+  padding: 30px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 5px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.create-form {
+  /* 新增與編輯表單都使用這個樣式 */
+  height: 40px;
+  width: 100%;
+  margin: 20px 0;
+  border: 1px solid rgb(71, 185, 80);
+  display: flex;
+}
+
+.create-form > input {
+  outline: none;
+  border: none;
+  background-color: #F0F4F8;
+  color: rgb(0, 0, 0);
+  width: 100%;
+  height: 100%;
+  padding-left: 10px;
+}
+
+.create-form > button {
+  border: none;
+  background-color: rgb(71, 185, 80);
+  color: white;
+  width: 50px;
+  height: 100%;
+  cursor: pointer;
+}
+
+.todo {
+  /* 單筆待辦事項的排列方式 */
+  background-color: #F0F4F8;
+  border: 1px solid rgb(71, 185, 80);
+  height: 40px;
+  padding: 0 10px;
+  margin-top: 10px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.todo p {
+  cursor: pointer;
+}
+
+.completed {
+  /* 已完成的事項變淡，並加上刪除線 */
+  opacity: 0.4;
+  text-decoration: line-through 3px black;
+}
