@@ -1,5 +1,5 @@
 # 專案名稱
-REACT版本- 代辦事項網頁（ToDo List）
+REACT - ToDo
 此專案為 前端框架 練習作品，
 主要用來熟悉 組件與JSX編寫。
 
@@ -19,8 +19,8 @@ https://aeunicronntd.github.io/React-TodoList/
 
 ##  練習重點
 - 複習js基礎
-- 事件監聽與資料處理
-- 基礎邏輯判斷
+- jsx語法
+- 組件導入與導出
 - 框架使用方式
 
 ##  備註
