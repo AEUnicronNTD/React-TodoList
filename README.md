@@ -1,16 +1,27 @@
-# React + Vite
+# 專案名稱
+REACT版本- 代辦事項網頁（ToDo List）
+此專案為 前端框架 練習作品，
+主要用來熟悉 組件與JSX編寫。
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+##  預覽
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+##  使用技術
+- HTML
+- CSS
+- JavaScript
+- react
 
-## React Compiler
+##  專案功能
+- 新增 / 刪除待辦事項
+- 打勾狀態切換（完成 / 未完成）
+- 編輯事項內容
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+##  練習重點
+- 複習js基礎
+- 事件監聽與資料處理
+- 基礎邏輯判斷
+- 框架使用方式
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+##  備註
+此專案為學習用途。
